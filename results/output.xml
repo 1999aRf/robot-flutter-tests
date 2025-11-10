@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on darwin)" generated="2025-11-10T14:13:23.984126" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot-Flutter-Tests" source="/Users/rinatagliulov/robot-flutter-tests">
+<suite id="s1-s1" name="Web" source="/Users/rinatagliulov/robot-flutter-tests/web">
+<suite id="s1-s1-s1" name="Tests" source="/Users/rinatagliulov/robot-flutter-tests/web/tests">
+<suite id="s1-s1-s1-s1" name="Add Task" source="/Users/rinatagliulov/robot-flutter-tests/web/tests/add_task.robot">
+<test id="s1-s1-s1-s1-t1" name="Web: Add Todo Item" line="9">
+<kw name="Open App" owner="keywords">
+<kw name="New Browser" owner="Browser">
+<msg time="2025-11-10T14:13:24.540245" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/Users/rinatagliulov/robot-flutter-tests/results/browser/traces/temp/e3338463-597c-4320-8c68-a09f58d07098"}</msg>
+<msg time="2025-11-10T14:13:24.580225" level="INFO">Starting Browser process /Users/rinatagliulov/robot-flutter-tests/venv/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:58527</msg>
+<msg time="2025-11-10T14:13:27.678145" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/Users/rinatagliulov/robot-flutter-tests/results/browser/traces/temp/e3338463-597c-4320-8c68-a09f58d07098"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-11-10T14:13:24.539093" elapsed="3.139989"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-11-10T14:13:29.514416" level="INFO">Successfully initialized new page object and opened url: http://localhost:60197/</msg>
+<msg time="2025-11-10T14:13:29.514809" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-11-10T14:13:27.679964" elapsed="1.835727"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-10T14:13:44.518031" level="INFO">Slept 15 seconds.</msg>
+<arg>15s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-10T14:13:29.516644" elapsed="15.001708"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2025-11-10T14:13:24.537631" elapsed="19.981025"/>
+</kw>
+<kw name="Page Should Contain Add Todo Button" owner="keywords">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-10T14:13:44.566283" level="INFO">Waited for Element with selector xpath=//flt-semantics[@role="button" and text()="Add Todo"] at state visible</msg>
+<arg>xpath=//flt-semantics[@role="button" and text()="Add Todo"]</arg>
+<arg>visible</arg>
+<arg>timeout=5s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-10T14:13:44.520832" elapsed="0.045901"/>
+</kw>
+<status status="PASS" start="2025-11-10T14:13:44.519488" elapsed="0.047506"/>
+</kw>
+<kw name="Page Should Contain Tabs" owner="keywords">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-10T14:13:44.577983" level="INFO">Waited for Element with selector xpath=//flt-semantics[@role="button" and contains(text(), "Todos") and contains(text(), "Tab 1 of 2")] at state visible</msg>
+<arg>xpath=//flt-semantics[@role="button" and contains(text(), "Todos") and contains(text(), "Tab 1 of 2")]</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-10T14:13:44.568186" elapsed="0.010127"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2025-11-10T14:13:44.585876" level="INFO">Waited for Element with selector xpath=//flt-semantics[@role="button" and contains(text(), "Stats") and contains(text(), "Tab 2 of 2")] at state visible</msg>
+<arg>xpath=//flt-semantics[@role="button" and contains(text(), "Stats") and contains(text(), "Tab 2 of 2")]</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2025-11-10T14:13:44.578646" elapsed="0.007565"/>
+</kw>
+<status status="PASS" start="2025-11-10T14:13:44.567574" elapsed="0.018876"/>
+</kw>
+<kw name="Click Add Todo Button" owner="keywords">
+<kw name="Click" owner="Browser">
+<msg time="2025-11-10T14:13:44.588384" level="INFO">Clicks the element 'xpath=//flt-semantics[@role="button" and text()="Add Todo"]'.</msg>
+<arg>xpath=//flt-semantics[@role="button" and text()="Add Todo"]</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-11-10T14:13:44.587683" elapsed="0.758926"/>
+</kw>
+<status status="PASS" start="2025-11-10T14:13:44.587048" elapsed="0.759839"/>
+</kw>
+<kw name="Close App" owner="keywords">
+<kw name="Close Browser" owner="Browser">
+<msg time="2025-11-10T14:13:46.730941" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-10T14:13:45.347855" elapsed="1.383567"/>
+</kw>
+<status status="PASS" start="2025-11-10T14:13:45.347261" elapsed="1.384461"/>
+</kw>
+<status status="PASS" start="2025-11-10T14:13:24.533584" elapsed="22.199222"/>
+</test>
+<status status="PASS" start="2025-11-10T14:13:24.279043" elapsed="22.493485"/>
+</suite>
+<status status="PASS" start="2025-11-10T14:13:24.273093" elapsed="22.517041"/>
+</suite>
+<status status="PASS" start="2025-11-10T14:13:24.268679" elapsed="22.558737"/>
+</suite>
+<status status="PASS" start="2025-11-10T14:13:23.991088" elapsed="22.846385"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Robot-Flutter-Tests" id="s1" pass="1" fail="0" skip="0">Robot-Flutter-Tests</stat>
+<stat name="Web" id="s1-s1" pass="1" fail="0" skip="0">Robot-Flutter-Tests.Web</stat>
+<stat name="Tests" id="s1-s1-s1" pass="1" fail="0" skip="0">Robot-Flutter-Tests.Web.Tests</stat>
+<stat name="Add Task" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">Robot-Flutter-Tests.Web.Tests.Add Task</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
